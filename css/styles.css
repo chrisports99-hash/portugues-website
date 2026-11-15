@@ -50,7 +50,7 @@ img { width: 100%; }
 
 .team, .gallery { flex-wrap: wrap; }
 
-.value-card, .team-member, .contact-item, .about-mission, .product-card, .tile {
+.value-card, .team-member, .contact-item, .order-form, .order-steps, .about-mission, .product-card, .tile {
   padding: 24px;
   background-color: white;
   border-radius: 20px;
@@ -118,12 +118,32 @@ img { width: 100%; }
 .product-info .btn { margin-top: 20px; }
 .price span { font-family: "Fredoka", sans-serif; font-size: 48px; color: #4C8C2B; }
 
+.steps { display: flex; justify-content: space-between; align-items: stretch; }
+.step, .order-box { padding: 24px; background-color: white; border-radius: 20px; }
+.step { width: 23%; text-align: center; font-size: 15px; }
+.order-box { margin-top: 24px; text-align: center; }
+.total { margin: 16px 0; }
+
 .tile { width: 32%; margin-bottom: 16px; padding: 30px 10px; text-align: center; font-size: 50px; }
 .tile p { font-size: 18px; }
 .tile { padding: 10px; }
 .tile img { height: 220px; object-fit: cover; border-radius: 14px; }
 
-.contact-info, .map-box { width: 48%; }
+.contact-info { width: 100%; }
 .contact-item { display: flex; margin-bottom: 16px; }
 .contact-icon { margin-right: 14px; font-size: 30px; }
-.map-box iframe { width: 100%; height: 320px; border: 0; border-radius: 20px; }
+
+@media (max-width: 800px) {
+  h1 { font-size: 40px; }
+  .hero-art { margin: 20px auto 0; }
+  .team-member, .tile { width: 48%; }
+
+  .header-inner, .hero-inner, .about-top, .values, .product-card,
+  .order-layout, .contact-grid, .footer-inner { display: block; }
+
+  .hero-text, .about-story, .about-mission, .value-card, .product-photo,
+  .product-info, .order-form, .order-steps, .contact-info {
+    width: 100%;
+    margin-bottom: 16px;
+  }
+}

@@ -87,10 +87,11 @@
                                 <li>Sweet Potatoes from Bukidnon</li>
                                 <li>Pineapples from Bukidnon</li>
                             </ul>
-                            <h3>Portion and packaging</h3>
+                            <h3>Kinds of Orders </h3>
                             <ul>
-                                <li>Portion: ___ per piece</li>
-                                <li>Packaging: ___</li>
+                                <li>Portion</li>
+                                <li>Bundles </li>
+                                <li>Bulk </li>
                             </ul>
                             <a href="#order" class="btn btn-big">Order Now</a>
                         </div>
@@ -126,50 +127,49 @@
 
             <!--Order Section-->
             <section class="section" id="order">
-                <div class="container">
-                    <h2>Order Pinya Puffs</h2>
-                    <p class="section-intro">Send us your order on Messenger. It only takes a minute.</p>
-
-                    <div class="steps">
-                        <div class="step">
-                            <p class="badge">1</p>
-                            <h4>Choose</h4>
-                            <p>Decide how many pieces you want.</p>
-                        </div>
-                        <div class="step">
-                            <p class="badge">2</p>
-                            <h4>Tell us</h4>
-                            <p>Where and when to meet or deliver.</p>
-                        </div>
-                        <div class="step">
-                            <p class="badge">3</p>
-                            <h4>Message us</h4>
-                            <p>Send your order on Messenger.</p>
-                        </div>
-                        <div class="step">
-                            <p class="badge">4</p>
-                            <h4>Pay</h4>
-                            <p>Cash or online payment.</p>
-                        </div>
-                    </div>
-
+                <h2>Order Pinya Puffs</h2>  
+                <div class="order-layout">
                     <div class="order-box">
-                        <h3>Include this in your message</h3>
-                        <p>Your name, number of pieces, pickup or delivery location, preferred time, and payment method.</p>
-                        <p class="total">Price: <strong>₱10</strong> per piece</p>
-                        <a href="https://www.facebook.com/andrewportugueskualalumpur6789?mibextid=ZbWKwL" target="_blank" class="btn btn-big">Order on Messenger</a>
-                    </div>
-                </div>
-            </section>
+                            <label>Your name</label>
+                            <input type="text" id="name">
+                            <label>Order</label>
+                            <select id="order">
+                                <option>Portion </option>
+                                <option>Bundle </option>
+                                <option>Bulk </option>
+                            </select>
+                            <label>How many pieces?</label>
+                            <input type="number" id="pieces" min="1" value="5">
+                            <label>Pickup or delivery?</label>
+                            <select id="method">
+                                <option>Pickup</option>
+                                <option>Delivery</option>
+                            </select>
+                            <label>Location</label>
+                            <input type="text" id="place" placeholder="e.g. Purok 6A, Poblacion">
+                            <label>Preferred time</label>
+                            <input type="text" id="time" placeholder="e.g. Tomorrow, 3:00 PM">
+                            <label>Payment</label>
+                            <select id="payment">
+                                <option>Cash</option>
+                                <option>Online payment</option>
+                            </select>
+                            <p class="total">Total: <strong id="total">₱50</strong></p>
+                            <button class="btn btn-big" id="orderBtn">Checkout</button>
+                            <p class="form-or">or</p>
+                            <a href="https://m.me/andrewportugueskualalumpur6789" target="_blank" class="btn btn-outline btn-big">Order on Messenger</a>
+                            <p id="message"></p>
+                        </div>
 
-                    <div class="order-steps">
-                    <h3>How it works</h3>
-                    <ol>
-                        <li>Choose how many pieces you want.</li>
-                        <li>Tell us where and when to meet or deliver.</li>
-                        <li>Message us on Messenger.</li>
-                        <li>Pay by cash or online payment.</li>
-                    </ol>
+                        <div class="order-steps">
+                            <h3>How it works</h3>
+                            <ol>
+                                <li>Fill in your order details.</li>
+                                <li>Tap Checkout to get your order code.</li>
+                                <li>Send the code and your order through Messenger.</li>
+                                <li>Pay by cash or online payment.</li>
+                            </ol>
+                        </div>
                     </div>
                 </div>
             </section>

@@ -1,19 +1,35 @@
-var pieces = document.getElementById("pieces");
+var orderType = document.getElementById("type");
+var quantity = document.getElementById("quantity");
 var total = document.getElementById("total");
-
-pieces.addEventListener("input", function () {
-  total.textContent = "₱" + pieces.value * 10;
-});
-
 var button = document.getElementById("orderBtn");
 var message = document.getElementById("message");
+
+function getTotal() {
+  var qty = quantity.value;
+
+  if (orderType.value === "piece") {
+    return qty * 10;
+  } else if (orderType.value === "bundle") {
+    return qty * 100;
+  } else {
+    return qty * 150;
+  }
+}
+
+function updateTotal() {
+  total.textContent = "₱" + getTotal();
+}
+orderType.addEventListener("change", updateTotal);
+quantity.addEventListener("input", updateTotal);
 
 button.addEventListener("click", function () {
 
   var name = document.getElementById("name").value;
+  var place = document.getElementById("place").value;
+  var time = document.getElementById("time").value;
 
-  if (name === "") {
-    alert("Please type your name first.");
+  if (name === "" || place === "" || time === "") {
+    alert("Please fill in your name, location, and preferred time.");
     return;
   }
 

@@ -82,6 +82,7 @@ img { width: 100%; }
 .footer-tagline { color: #F9C80E; }
 .nav a, .footer-nav a { margin-left: 14px; color: white; text-decoration: none; }
 .copyright { margin-top: 20px; text-align: center; }
+html { scroll-padding-top: 100px; }
 
 .hero { padding: 60px 0; }
 .hero-text { width: 55%; }

@@ -129,6 +129,7 @@ html { scroll-padding-top: 100px; }
 
 #team { border-bottom: 6px solid #F9C80E; }
 #gallery { border-top: 6px solid #F9C80E; }
+#order { border-bottom: 6px solid #F9C80E; }
 
 .product-card { align-items: stretch; padding: 0; overflow: hidden; }
 .product-photo { width: 40%; background-color: #F9C80E; }

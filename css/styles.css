@@ -108,13 +108,9 @@ html { scroll-padding-top: 100px; }
 .team-small .team-photo { width: 80px; height: 80px; }
 .team-small h4 { font-size: 14px; }
 #team h3 { text-align: center; font-size: 20px; margin: 24px 0 16px; }
+.section h2, .section-intro {text-align: center; }
+.section h2 { margin-bottom: 10px; }
 
-#team h2, #gallery h2 {
-    display: table;         
-    margin: 0 auto 10px;    
-    text-align: center;
-    border-radius: 30px;
-}
 .badge {
   width: 60px;
   height: 60px;

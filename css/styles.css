@@ -234,7 +234,7 @@ html { scroll-padding-top: 100px; }
     gap: 24px 20px;
     width: 100%;
     margin: 0;
-    padding: 0 16px;
+    padding: 10px 16px;
   }
   .team-member, .tile {
     width: calc(50% - 10px);

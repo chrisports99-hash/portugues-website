@@ -231,13 +231,13 @@ html { scroll-padding-top: 100px; }
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 16px;
+    gap: 24px 20px;
     width: 100%;
     margin: 0;
     padding: 0 16px;
   }
   .team-member, .tile {
-    width: calc(50% - 8px);
+    width: calc(50% - 10px);
     margin: 0;
     padding: 20px 12px;
   }

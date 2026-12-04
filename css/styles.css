@@ -227,6 +227,13 @@ html { scroll-padding-top: 100px; }
     display: block;
     border: 0;
   }
+  .team {
+    row-gap: 24px;
+    column-gap: 16px;
+  }
+  .team-member, .tile {
+    padding: 20px 12px;
+  }
   .team-all {
     display: flex;
     flex-wrap: wrap;

@@ -233,13 +233,17 @@ html { scroll-padding-top: 100px; }
     justify-content: center;
     gap: 24px 16px;
     width: 100%;
-    margin: 10;
+    margin: 0;
     padding: 0px 16px;
   }
   .team-member, .tile {
     width: calc(50% - 8px);
-    margin: 10;
+    margin: 0;
     padding: 20px 12px;
+  }
+  .team {
+    row-gap: 24px;
+    column-gap: 16px;
   }
   .leaders {
     display: flex;

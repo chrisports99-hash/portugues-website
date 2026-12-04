@@ -233,12 +233,12 @@ html { scroll-padding-top: 100px; }
     justify-content: center;
     gap: 24px 16px;
     width: 100%;
-    margin: 0;
+    margin: 10;
     padding: 0px 16px;
   }
   .team-member, .tile {
     width: calc(50% - 8px);
-    margin: 0;
+    margin: 10;
     padding: 20px 12px;
   }
   .leaders {
